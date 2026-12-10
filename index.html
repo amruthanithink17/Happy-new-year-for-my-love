@@ -1,0 +1,1234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Six Years of Us ❤️ | Our Forever Begins in 2027</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --red: #c83e50;
+    --dark-red: #9f263c;
+    --soft-red: #fff0f2;
+    --green: #527b62;
+    --soft-green: #edf5ee;
+    --cream: #fffdfb;
+    --dark: #30272a;
+    --muted: #81777a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-label {
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.section-title {
+    font-size: clamp(34px, 5vw, 52px);
+    margin: 12px 0 18px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: rgba(255,253,251,.95);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 3px 20px rgba(0,0,0,.04);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-family: 'Great Vibes', cursive;
+    color: var(--red) !important;
+    font-size: 32px;
+}
+
+.nav-link {
+    color: var(--dark) !important;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: var(--red) !important;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, #fce5e8 0, transparent 30%),
+        radial-gradient(circle at 85% 80%, #e6f1e7 0, transparent 30%),
+        var(--cream);
+    padding: 120px 20px 80px;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-heart {
+    color: var(--red);
+    font-size: 45px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    color: var(--dark-red);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-subtitle {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.hero-photo {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid white;
+    box-shadow: 0 15px 45px rgba(160,50,70,.15);
+    margin-top: 25px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--red);
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: var(--dark-red);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    border: 1px solid var(--green);
+    color: var(--green);
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.secondary-btn:hover {
+    background: var(--green);
+    color: white;
+}
+
+/* INTRO */
+
+.intro-section {
+    background: white;
+}
+
+.intro-card {
+    background: var(--soft-red);
+    border-radius: 25px;
+    padding: 45px;
+    text-align: center;
+}
+
+.intro-card p {
+    line-height: 2;
+    color: #66575b;
+    font-size: 16px;
+}
+
+/* STORY */
+
+.story-section {
+    background: var(--soft-green);
+}
+
+.story-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px auto;
+    max-width: 750px;
+    position: relative;
+}
+
+.story-year {
+    min-width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: white;
+    color: var(--green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.story-content {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    flex: 1;
+}
+
+.story-content h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-red);
+    margin-bottom: 8px;
+}
+
+.story-content p {
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* MEMORIES */
+
+.memories-section {
+    background: white;
+}
+
+.memory-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.memory-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.memory-card:hover img {
+    transform: scale(1.08);
+}
+
+.memory-caption {
+    padding: 17px;
+    background: white;
+}
+
+.memory-caption h5 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-red);
+    margin-bottom: 5px;
+}
+
+.memory-caption p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* SEASONS */
+
+.seasons-section {
+    background: var(--soft-red);
+}
+
+.season-card {
+    height: 100%;
+    padding: 35px 25px;
+    border-radius: 20px;
+    background: white;
+    text-align: center;
+    transition: .3s;
+}
+
+.season-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.07);
+}
+
+.season-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.season-card h4 {
+    color: var(--dark-red);
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+}
+
+.season-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* REASONS */
+
+.reasons-section {
+    background: white;
+}
+
+.reason-box {
+    padding: 20px;
+    border-bottom: 1px solid #f3e5e7;
+    font-size: 16px;
+    color: #62575a;
+}
+
+.reason-box span {
+    color: var(--red);
+    margin-right: 12px;
+}
+
+/* LETTER */
+
+.letter-section {
+    background: var(--soft-green);
+}
+
+.letter-card {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 55px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.04);
+    text-align: center;
+}
+
+.letter-card p {
+    color: #6e6265;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.letter-signature {
+    font-size: 42px;
+    color: var(--red);
+    margin-top: 20px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    background:
+        linear-gradient(rgba(116,31,48,.88), rgba(116,31,48,.88)),
+        url('images/wedding-background.jpg') center/cover;
+    color: white;
+    text-align: center;
+}
+
+.countdown-section .section-label {
+    color: #f9cbd2;
+}
+
+.countdown-section .section-title {
+    color: white;
+}
+
+.countdown-box {
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 18px;
+    padding: 25px 10px;
+    backdrop-filter: blur(8px);
+}
+
+.countdown-box h2 {
+    font-size: 45px;
+    margin: 0;
+}
+
+.countdown-box p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 8px 0 0;
+    color: #ffe3e7;
+}
+
+.wedding-note {
+    margin-top: 35px;
+    font-size: 22px;
+    font-family: 'Great Vibes', cursive;
+}
+
+/* FOOTER */
+
+footer {
+    background: #30272a;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer .script {
+    font-size: 42px;
+    color: #ffb9c3;
+}
+
+footer p {
+    color: #d5c9cc;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* FLOATING HEARTS */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: var(--red);
+    pointer-events: none;
+    z-index: 999;
+    animation: floatUp 6s linear forwards;
+    opacity: .6;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% { opacity: .7; }
+    100% {
+        transform: translateY(-110vh) rotate(40deg);
+        opacity: 0;
+    }
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* IMAGE MODAL */
+
+.modal-content {
+    background: transparent;
+    border: none;
+}
+
+.modal-body img {
+    max-height: 85vh;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .hero {
+        min-height: 95vh;
+    }
+
+    .hero-photo {
+        width: 170px;
+        height: 170px;
+    }
+
+    .story-item {
+        gap: 12px;
+    }
+
+    .story-year {
+        min-width: 65px;
+        height: 65px;
+        font-size: 16px;
+    }
+
+    .story-content {
+        padding: 18px;
+    }
+
+    .intro-card, .letter-card {
+        padding: 30px 20px;
+    }
+
+    .memory-card img {
+        height: 250px;
+    }
+
+    .countdown-box h2 {
+        font-size: 30px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">Our Love ❤️</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#story">Our Story</a></li>
+                <li class="nav-item"><a class="nav-link" href="#memories">Memories</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reasons">Why I Love You</a></li>
+                <li class="nav-item"><a class="nav-link" href="#letter">My Letter</a></li>
+                <li class="nav-item"><a class="nav-link" href="#wedding">2027 💍</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="hero-heart">♥</div>
+
+        <p class="section-label">A Love Story Written by Two Hearts</p>
+
+        <h1>
+            Six Years of <span>Us</span><br>
+            One Lifetime of Forever
+        </h1>
+
+        <p class="hero-subtitle">
+            Six beautiful years of love, friendship, laughter,
+            little fights, countless memories and endless dreams.
+            And now, our most beautiful chapter is waiting for us.
+        </p>
+
+        <!-- Replace with your main couple photo -->
+        <img src="images/couple-main.jpg"
+             alt="Our favourite picture"
+             class="hero-photo">
+
+        <div class="mt-4">
+            <a href="#story" class="primary-btn">
+                Explore Our Love Story ❤️
+            </a>
+        </div>
+
+        <p class="mt-4 text-muted small">
+            6 Years Together · Forever Starts in 2027
+        </p>
+
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-padding intro-section">
+    <div class="container">
+        <div class="intro-card reveal">
+
+            <p class="section-label">To My Favourite Person</p>
+
+            <h2 class="section-title">
+                My Love, My Best Friend,<br>My Future Husband ❤️
+            </h2>
+
+            <p>
+                Who knew that one beautiful beginning would become
+                six years of memories, love and togetherness?
+
+                We have grown together, learned together, laughed together
+                and made so many beautiful memories.
+
+                Every moment with you has become a special part of my life.
+
+                Now, in 2027, we are getting ready to turn our love story
+                into a lifetime together.
+
+                I cannot wait for the day I get to call you my husband.
+                This is not the end of our love story.
+                It is the beginning of forever.
+            </p>
+
+            <h2 class="script mt-4" style="color:var(--red);">
+                I choose you. Always. ❤️
+            </h2>
+
+        </div>
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section-padding story-section" id="story">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <p class="section-label">Every Moment Matters</p>
+            <h2 class="section-title">Our Six-Year Journey</h2>
+            <p class="section-description">
+                Six years, countless memories and one beautiful dream
+                of spending forever together.
+            </p>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2021</div>
+            <div class="story-content">
+                <h4>The Beginning ❤️</h4>
+                <p>
+                    The beginning of something beautiful.
+                    Two hearts started a journey that would change
+                    our lives forever.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2022</div>
+            <div class="story-content">
+                <h4>Growing Together 🌸</h4>
+                <p>
+                    More conversations, more laughter, more memories
+                    and a love that kept growing stronger.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2023</div>
+            <div class="story-content">
+                <h4>Stronger Than Ever 💕</h4>
+                <p>
+                    Learning about each other, understanding each other
+                    and making our relationship even more special.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2024</div>
+            <div class="story-content">
+                <h4>Beautiful Memories 🌷</h4>
+                <p>
+                    Every little moment became a memory worth keeping.
+                    Together, we continued writing our story.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2025</div>
+            <div class="story-content">
+                <h4>Still Choosing Each Other ❤️</h4>
+                <p>
+                    Through every smile and every challenge,
+                    we continued to stand beside each other.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2026</div>
+            <div class="story-content">
+                <h4>Dreaming of Forever 💍</h4>
+                <p>
+                    Six years of love and a beautiful future
+                    getting closer with every passing day.
+                </p>
+            </div>
+        </div>
+
+        <div class="story-item reveal">
+            <div class="story-year">2027</div>
+            <div class="story-content">
+                <h4>Our Forever Begins 💍</h4>
+                <p>
+                    From boyfriend and girlfriend to husband and wife.
+                    A new chapter, a new home and a lifetime of love.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MEMORIES -->
+<section class="section-padding memories-section" id="memories">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <p class="section-label">Little Moments, Big Memories</p>
+            <h2 class="section-title">Our Memory Book 📸</h2>
+            <p class="section-description">
+                Every picture tells a story.
+                Every memory has a special place in my heart.
+            </p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-1.jpg" alt="Our first memory">
+                    <div class="memory-caption">
+                        <h5>Our First Memories</h5>
+                        <p>The beginning of our beautiful journey ❤️</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-2.jpg" alt="Our special moments">
+                    <div class="memory-caption">
+                        <h5>My Favourite Smile</h5>
+                        <p>A moment I wish I could relive.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-3.jpg" alt="Our happy moments">
+                    <div class="memory-caption">
+                        <h5>Our Happy Days</h5>
+                        <p>Nothing feels better than being with you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-4.jpg" alt="Our travel memory">
+                    <div class="memory-caption">
+                        <h5>Little Adventures</h5>
+                        <p>Every journey is better with you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-5.jpg" alt="Our favourite photo">
+                    <div class="memory-caption">
+                        <h5>My Safe Place</h5>
+                        <p>With you, everything feels right.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 reveal">
+                <div class="memory-card" onclick="openImage(this)">
+                    <img src="images/memory-6.jpg" alt="Our future">
+                    <div class="memory-caption">
+                        <h5>Forever To Go</h5>
+                        <p>And our best memories are yet to come.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- THROUGH EVERY SEASON -->
+<section class="section-padding seasons-section">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <p class="section-label">Our Love Is More Than Moments</p>
+            <h2 class="section-title">Through Every Season</h2>
+            <p class="section-description">
+                Love is not just about the perfect days.
+                It is about choosing each other every single day.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-3 col-sm-6 reveal">
+                <div class="season-card">
+                    <div class="season-icon">😂</div>
+                    <h4>Our Laughter</h4>
+                    <p>
+                        The silly jokes, endless talks and little things
+                        that make us laugh together.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 reveal">
+                <div class="season-card">
+                    <div class="season-icon">🤍</div>
+                    <h4>Our Understanding</h4>
+                    <p>
+                        Learning to understand, respect and support
+                        each other through everything.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 reveal">
+                <div class="season-card">
+                    <div class="season-icon">🌈</div>
+                    <h4>Our Strength</h4>
+                    <p>
+                        Every challenge made us stronger
+                        and every day taught us something new.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 reveal">
+                <div class="season-card">
+                    <div class="season-icon">💍</div>
+                    <h4>Our Forever</h4>
+                    <p>
+                        The dream of building a beautiful life
+                        together is getting closer.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY I LOVE YOU -->
+<section class="section-padding reasons-section" id="reasons">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <p class="section-label">A Million Reasons</p>
+            <h2 class="section-title">Why I Love You ❤️</h2>
+            <p class="section-description">
+                I could write a thousand pages,
+                but these are just a few reasons.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because you make me smile even on difficult days.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because I can be completely myself with you.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because you are my best friend and my favourite person.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because you make ordinary moments feel special.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because we dream about the same beautiful future.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because after six years, I still choose you.
+                </div>
+
+                <div class="reason-box reveal">
+                    <span>♥</span> Because I cannot wait to spend the rest of my life with you.
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="section-padding letter-section" id="letter">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <p class="section-label">A Little Something From My Heart</p>
+            <h2 class="section-title">To My Future Husband 💌</h2>
+        </div>
+
+        <div class="letter-card reveal">
+
+            <h2 class="script mb-4" style="color:var(--red);">
+                My Dearest Love,
+            </h2>
+
+            <p>
+                Six years ago, we started a journey.
+                At that time, we didn't know how many beautiful memories
+                we would create or how much we would grow together.
+            </p>
+
+            <p>
+                We have shared smiles, laughter, little fights,
+                dreams and countless unforgettable moments.
+                Thank you for being part of my life and for making
+                these six years so special.
+            </p>
+
+            <p>
+                I know our journey will have many more chapters.
+                There will be happy days, difficult days,
+                unexpected surprises and beautiful adventures.
+                But one thing I know for sure is that I want to face
+                all of them with you.
+            </p>
+
+            <p>
+                In 2027, we are going to begin a new chapter.
+                I am so excited to build our own little world,
+                make new memories and create a lifetime of happiness
+                together.
+            </p>
+
+            <p>
+                I don't need a perfect life.
+                I just want a beautiful life with you.
+                Today, tomorrow and forever.
+            </p>
+
+            <div class="letter-signature script">
+                Forever Yours ❤️
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WEDDING COUNTDOWN -->
+<section class="section-padding countdown-section" id="wedding">
+    <div class="container">
+
+        <p class="section-label">The Next Chapter Awaits</p>
+
+        <h2 class="section-title">
+            Our Forever Begins in 2027 💍
+        </h2>
+
+        <p class="mb-5">
+            Counting down to the day our love story becomes a marriage story.
+        </p>
+
+        <div class="row justify-content-center g-3">
+
+            <div class="col-3 col-md-2">
+                <div class="countdown-box">
+                    <h2 id="days">---</h2>
+                    <p>DAYS</p>
+                </div>
+            </div>
+
+            <div class="col-3 col-md-2">
+                <div class="countdown-box">
+                    <h2 id="hours">--</h2>
+                    <p>HOURS</p>
+                </div>
+            </div>
+
+            <div class="col-3 col-md-2">
+                <div class="countdown-box">
+                    <h2 id="minutes">--</h2>
+                    <p>MINUTES</p>
+                </div>
+            </div>
+
+            <div class="col-3 col-md-2">
+                <div class="countdown-box">
+                    <h2 id="seconds">--</h2>
+                    <p>SECONDS</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="wedding-note">
+            From six years of togetherness to a lifetime of love. ❤️
+        </p>
+
+        <h2 class="script mt-4" style="font-size:48px;">
+            See you at the altar, my love!
+        </h2>
+
+    </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="section-padding text-center">
+    <div class="container reveal">
+
+        <p class="section-label">And This Is Just The Beginning</p>
+
+        <h2 class="section-title">
+            Six Years Behind Us.<br>
+            Forever Ahead Of Us.
+        </h2>
+
+        <p class="section-description mb-4">
+            Thank you for being my today, my tomorrow
+            and every beautiful dream in between.
+        </p>
+
+        <h2 class="script" style="font-size:55px;color:var(--red);">
+            I Love You Always ❤️
+        </h2>
+
+        <p class="mt-3 text-muted">
+            Our story. Our love. Our forever.
+        </p>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="script">Made With All My Love ❤️</div>
+    <p>Six Years of Us · Our Forever Begins in 2027</p>
+    <p>Forever & Always ♥</p>
+</footer>
+
+<!-- IMAGE VIEWER MODAL -->
+<div class="modal fade" id="imageModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <button type="button"
+                    class="btn-close btn-close-white ms-auto d-block mb-3"
+                    data-bs-dismiss="modal"></button>
+                <img id="modalImage" src="" alt="Memory preview">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+/* ===================================
+   WEDDING COUNTDOWN
+   Change this date to your actual wedding date.
+   Format: YYYY-MM-DDTHH:MM:SS
+=================================== */
+
+const weddingDate = new Date("2027-12-15T09:00:00").getTime();
+
+function updateCountdown() {
+
+    const now = new Date().getTime();
+    const distance = weddingDate - now;
+
+    if (distance < 0) {
+        document.getElementById("days").innerText = "0";
+        document.getElementById("hours").innerText = "0";
+        document.getElementById("minutes").innerText = "0";
+        document.getElementById("seconds").innerText = "0";
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / (1000 * 60)) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+/* ===================================
+   IMAGE POPUP
+=================================== */
+
+function openImage(card) {
+
+    const image = card.querySelector("img");
+
+    document.getElementById("modalImage").src = image.src;
+
+    const modal = new bootstrap.Modal(
+        document.getElementById("imageModal")
+    );
+
+    modal.show();
+}
+
+
+/* ===================================
+   SCROLL REVEAL ANIMATION
+=================================== */
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+/* ===================================
+   FLOATING HEART ANIMATION
+=================================== */
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = Math.random() > 0.5 ? "♥" : "♡";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (12 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 900);
+
+
+/* ===================================
+   CLOSE MOBILE MENU AFTER CLICK
+=================================== */
+
+document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        const menu = document.getElementById("navbarNav");
+
+        const bsCollapse = bootstrap.Collapse.getInstance(menu);
+
+        if (bsCollapse) {
+            bsCollapse.hide();
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
